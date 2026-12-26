@@ -1605,7 +1605,7 @@
     "name": "Max",
     "login": "onmax",
     "avatar": "https://avatars.githubusercontent.com/u/22072217?v=4",
-    "amount": 5,
+    "amount": -1,
     "link": "https://github.com/onmax",
     "org": false,
     "isOneTime": false
